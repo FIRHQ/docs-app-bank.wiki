@@ -16,3 +16,7 @@
 
 * [初始化session](初始化session.json)
 
+**接口详情grpc版**
+
+* [初始化session](初始化session.grpc)
+
