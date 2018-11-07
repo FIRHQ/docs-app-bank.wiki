@@ -14,5 +14,5 @@
 
 **接口详情json版**
 
-* [初始化session](初始化session.java)*
+* [初始化session](初始化session.json)
 
