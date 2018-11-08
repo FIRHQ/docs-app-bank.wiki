@@ -72,11 +72,39 @@
   </thead>
   <tbody>
     <tr>
-      <td>access_key</td>
+      <td>app_id</td>
       <td>string</td>
       <td>是</td>
       <td>length >=1 length <=64</td>
-      <td>应用的访问token，代表唯一</td>
+      <td>应用唯一id</td>
+    </tr>
+    <tr>
+      <td>developer_id</td>
+      <td>string</td>
+      <td>是</td>
+      <td>length >=1 length <=64</td>
+      <td>开发者唯一id</td>
+    </tr>
+    <tr>
+      <td>secret_key</td>
+      <td>string</td>
+      <td>是</td>
+      <td>length >=1 length <=255</td>
+      <td>对称加密用的密钥，需要使用非对称私钥进行解密后使用。</td>
+    </tr>
+    <tr>
+      <td>secret_key</td>
+      <td>string</td>
+      <td>是</td>
+      <td>length >=1 length <=255</td>
+      <td>对称加密用的密钥，需要使用非对称私钥进行解密后使用。</td>
+    </tr>
+    <tr>
+      <td>session_id</td>
+      <td>string</td>
+      <td>是</td>
+      <td>length >=1 length <=64</td>
+      <td>session唯一id</td>
     </tr>
   </tbody>
 </table>
