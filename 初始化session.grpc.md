@@ -54,7 +54,7 @@
 
 ```javascript
 {
-    "access_key": "string"
+  "access_key": "string"
 }
 ```
 
@@ -109,3 +109,13 @@
   </tbody>
 </table>
 
+* 应答示例
+
+```javascript
+{
+  "app_id": "string",
+  "developer_id": "string",
+  "secret_key": "string",
+  "session_id": "string"
+}
+```
