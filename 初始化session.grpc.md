@@ -7,15 +7,15 @@
 
 * header字段
 
-名称 | 类型 | 必填 | 限制 | 描述
-----|----|----|----|----
+| 名称 | 类型 | 必填 | 限制 | 描述 |
+|----|----|----|----|----|
 sign | string | 是 | 无 | 对请求body进行protobuf序列化后签名
 
 * 请求字段
 
-名称 | 类型 | 必填 | 限制 | 描述
-----|----|----|----|----
-access_key | string | 是 | length >=1 length <=64 | 应用的访问token，代表唯一
+|名称 | 类型 | 必填 | 限制 | 描述|
+|----|----|----|----|----|
+|access_key | string | 是 | length >=1 length <=64 | 应用的访问token，代表唯一|
 
 * 请求示例
 
@@ -27,12 +27,12 @@ access_key | string | 是 | length >=1 length <=64 | 应用的访问token，代�
 
 * 应答
 
-名称 | 类型 | 必填 | 限制 | 描述
-----|----|----|----|----
-app_id | string | 是 | length >=1 length <=64 | 应用唯一id
-developer_id | string | 是 | length >=1 length <=64 | 开发者唯一id
-secret_key | string | 是 | length >=1 length <=255 | 对称加密用的密钥，需要使用非对称私钥进行解密后使用。
-session_id | string | 是 | length >=1 length <=64 | session唯一id
+|名称 | 类型 | 必填 | 限制 | 描述|
+|----|----|----|----|----|
+|app_id | string | 是 | length >=1 length <=64 | 应用唯一id|
+|developer_id | string | 是 | length >=1 length <=64 | 开发者唯一id|
+|secret_key | string | 是 | length >=1 length <=255 | 对称加密用的密钥，需要使用非对称私钥进行解密后使用。|
+|session_id | string | 是 | length >=1 length <=64 | session唯一id|
 
 * 应答示例
 
