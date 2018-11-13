@@ -1,11 +1,11 @@
 ### 应用初始化session
 应用通过该接口进行初始化设置，初始化完成后应用相关信息被保存到当前session。
 
-* 服务:应用初始化session
+* 服务: 应用初始化session
 
-* 接口名：https://open-gateway.akeywallet.com/v1/developer/init_session
+* 接口名: https://open-gateway.akeywallet.com/v1/developer/init_session
 
-* Method: POST
+* 请求方式: POST
 
 * header字段
 
