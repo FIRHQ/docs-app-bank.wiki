@@ -16,8 +16,10 @@
 **接口详情json版**
 
 * [初始化session](初始化session.json)
+* [两步验证](两步验证)
 
 **接口详情grpc版**
 
 * [初始化session](初始化session.grpc)
+* [两步验证](两步验证)
 
