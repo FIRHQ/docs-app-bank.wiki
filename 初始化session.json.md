@@ -17,7 +17,9 @@
 
 | 名称 | 类型 | 必填 | 限制 | 描述 |
 | ---- | ---- | ---- | ---- | ---- |
-| access_key | string | 是 | length >=1 length <=64 | 应用的访问token，代表唯一 |
+| access_key | string | yes | length >=1 length <=64 | 应用的访问token，代表唯一 |
+| crypto_type | string | yes | RSA, CURVE | 加密类型 |
+
 
 * 请求示例
 
@@ -31,10 +33,11 @@
 
 | 名称 | 类型 | 必填 | 限制 | 描述 |
 | ---- | ---- | ---- | ---- | ---- |
-| app_id | string | 是 | length >=1 length <=64 | 应用唯一id |
-| developer_id | string | 是 | length >=1 length <=64 | 开发者唯一id |
-| secret_key | string | 是 | length >=1 length <=255 | 对称加密用的密钥，需要使用非对称私钥进行解密后使用。 |
-| session_id | string | 是 | length >=1 length <=64 | session唯一id |
+| app_id | string | yes | length >=1 length <=64 | 应用唯一id |
+| developer_id | string | yes | length >=1 length <=64 | 开发者唯一id |
+| secret_key | string | yes | length >=1 length <=255 | 对称加密用的密钥，需要使用非对称私钥进行解密后使用。 |
+| session_id | string | yes | length >=1 length <=64 | session唯一id |
+| crypto_type | string | yes | RSA, CURVE | 加密类型 |
 
 * 应答示例
 
