@@ -25,7 +25,8 @@
 
 ```javascript
 {
-  "access_key": "string"
+  "access_key": "string",
+  "crypto_type": "string"
 }
 ```
 
@@ -46,6 +47,7 @@
   "app_id": "string",
   "developer_id": "string",
   "secret_key": "string",
-  "session_id": "string"
+  "session_id": "string",
+  "crypto_type": "string"
 }
 ```
