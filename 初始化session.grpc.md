@@ -1,4 +1,7 @@
+# 接口详情grpc版
+
 ### 应用初始化session
+
 应用通过该接口进行初始化设置，初始化完成后应用相关信息被保存到当前session。
 
 * 服务:DeveloperService
