@@ -15,7 +15,7 @@
 
 | 名称 | 类型 | 必填 | 限制 | 描述 |
 | ---- | ---- | ---- | ---- | ---- |
-| sign | string | 是 | 无 | 对请求body进行protobuf序列化后签名 |
+| Grpc-Metadata-sign | string | 是 | 无 | 对请求body进行protobuf序列化后签名 |
 
 * 请求字段
 
