@@ -12,3 +12,4 @@ SDK > proto文件
 | | createBank | 开通银行 |
 | | createBankAddress | 银行开通主网地址 |
 | | createBankCurrency | 银行开通资金池 |
+| [user.proto](https://github.com/FIRHQ/akey-app-bank-examples/blob/master/proto/user.proto) | signInAppUser | 登记app用户 |
