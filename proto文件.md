@@ -17,3 +17,7 @@ SDK > proto文件
 | | sendTx | 发送用户间转账交易 |
 | | getBalance | 获取用户资金池余额 |
 | | createUserAddress | 开通个人主网地址 |
+| [tsv.proto](https://github.com/FIRHQ/akey-app-bank-examples/blob/master/proto/tsv.proto) | getProvider | 获取服务商详情 |
+| | generateKey | 为用户生成绑定密钥 |
+| | bindKey | 绑定用户 |
+| | verifyCode | 确认两步验证验证码 |
